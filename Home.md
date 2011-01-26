@@ -1,7 +1,7 @@
 ## Download Fbuild
 
 * Install [Python 3.1](http://docs.python.org/3.1).
-* Download fbuild with `curl -L https://github.com/erickt/fbuild/tarball/v0.2 | tar -zx`.
+* Download Fbuild with `curl -L https://github.com/erickt/fbuild/tarball/v0.2 | tar -zx`.
 * Install Fbuild with `python3.1 setup.py install`.
 
 ## Using Fbuild to compile a C file
