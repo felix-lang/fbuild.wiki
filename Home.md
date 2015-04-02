@@ -1,13 +1,13 @@
 ## Requirements.
 
-* Install [Python 3.1](http://docs.python.org/3.1).
+* Install [Python 3](https://www.python.org/downloads/).
 
 ## Download and Install Fbuild
 
 ```
-% curl -L https://github.com/erickt/fbuild/tarball/v0.2 | tar -zx`.
-% cd erickt-fbuild-a0bd691
-% python3.1 setup.py install
+$ git clone https://github.com/felix-lang/fbuild.git
+$ cd fbuild
+$ python3 setup.py install # prefix this command with `sudo` if it fails because of permissions
 ```
 
 ## Using Fbuild to compile a C file
@@ -23,7 +23,7 @@ int main(int argc, char** argv) {
 }
 ```
 
-To compile this code with Fbuild, create a Python 3.1 file `fbuildroot.py`:
+To compile this code with Fbuild, create a Python source file named `fbuildroot.py`:
 
 ```python3
 import fbuild.builders.c
@@ -44,7 +44,7 @@ def build(ctx):
 Then to compile the code, simply run:
 
 ```
-% fbuild
+$ fbuild
 determining platform     : {'bsd', 'darwin', 'macosx', 'posix'}
 looking for program gcc   : ok /usr/bin/gcc
 checking gcc              : ok
@@ -62,7 +62,7 @@ build/test
 Fbuild will cache the results, so if you run it again it won't recompile the code:
 
 ```
-% fbuild
+$ fbuild
 build/test
 ```
 
@@ -112,7 +112,7 @@ def build(ctx):
 This is what happens when you run `fbuild`:
 
 ```
-% fbuild
+$ fbuild
 determining platform     : {'bsd', 'darwin', 'macosx', 'posix'}
 looking for program gcc   : ok /usr/bin/gcc
 checking gcc              : ok
